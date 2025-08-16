@@ -1,0 +1,123 @@
+body {
+    background-color: #6e5c62;
+    font-family: sans-serif;
+}
+
+/* Centralizando o conteúdo principal */
+main{
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+}
+
+h1 {
+    color: white;
+    text-align: center;
+    font-family: "Comic Sans MS", cursive;
+}
+
+.linha {
+  display: flex;
+  gap: 5px; /* Espaço entre as letras */
+  margin-bottom: 5px;
+}
+
+#teclado-do-jogo {
+	margin-top: 45px;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+.teclado {
+    width: 50px;
+    height: 40px;
+    font-size: 2rem;
+    text-transform: uppercase;
+    color: white;
+	background-color: #4c4347;
+	border: none; /* Removendo borda padrão do botão */
+    border-radius: 5px;
+    font-family: "Comic Sans MS", cursive;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.backspace, .enter {
+	background-color: #4c4347;
+	border: none; /* Removendo borda padrão do botão */
+    border-radius: 5px;
+    padding: 0 16px;
+	color: white;
+	font-size: 1.2rem;
+  font-family: "Comic Sans MS", cursive;
+}
+
+.letra {
+  width: 30px;
+  height: 30px;
+  background-color: transparent; /* Removendo cor padrão do input */
+  border: 2px solid #d3d6da;
+  border-radius: 5px;
+  font-size: 2rem;
+  font-weight: bold;
+  color: white;
+  text-align: center;
+  text-transform: uppercase;
+  font-family: "Comic Sans MS", cursive;
+}
+
+/* Classes para os estados das letras */
+.letra.correta {
+  background-color: #6aaa64; /* Letras presentes em lugares CORRETOS */
+  color: white;
+  border-color: #6aaa64;
+  font-family: "Comic Sans MS", cursive;
+}
+
+.letra.presente {
+  background-color: #c9b458; /* Letras presentes em lugares ERRADOS */
+  color: white;
+  border-color: #c9b458;
+  font-family: "Comic Sans MS", cursive;
+}
+
+.letra.ausente {
+  background-color: rgb(49, 42, 44); /* Letras AUSENTES */
+  color: white;
+  border-color: rgb(49, 42, 44);
+  font-family: "Comic Sans MS", cursive;
+}
+
+.letra.ativas { /* Letras de Linhas ativas */
+  color: white;
+	background-color: transparent;
+  font-family: "Comic Sans MS", cursive;
+}
+
+.letra.espera { /* Letras de Linhas ainda não jogadas */
+	background-color: #615458;
+	border-radius: 5px;
+	border: 2px solid #615458;
+  font-family: "Comic Sans MS", cursive;
+}
+
+.teclado.desabilitada {
+  font-size: 0;
+}
+
+#caixa-temporizador {
+  display: flex;
+  justify-content: flex-start; /* Alinha os itens ao início do container (à esquerda) */
+  align-items: center; /* Opcional: Alinha verticalmente */
+  height: flex; /* Exemplo para ocupar a altura total da tela */
+}
+
+
+#temporizador {
+  color: white;
+  text-align: center;
+  font-family: "Comic Sans MS", cursive;
+}
